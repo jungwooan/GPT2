@@ -1,0 +1,54 @@
+# Build 결과물
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.tmp
+*.bak
+*.swp
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 관련
+.vs/
+*.dbmdl
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test 결과
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Azure
+*.azurePubxml
+*.publishproj
+
+# 기타 자동 생성 파일
+*.vsidx
+*.vssscc
+*.vsp
+*.psess
+*.pidb
+*.svclog
+*.scc
+
+# OS 파일
+.DS_Store
+Thumbs.db

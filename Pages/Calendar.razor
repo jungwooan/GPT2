@@ -1,0 +1,9 @@
+﻿@page "/calendar"
+@inject ParkingWasm.Services.Store Store
+
+<h3>캘린더 (샘플)</h3>
+
+<p class="text-muted">
+    여기는 그리드로 일자별 사용/반납/외부 주차 수를 표시하도록 확장하면 됩니다.
+    현재 사용자 수: @Store.Users.Count
+</p>

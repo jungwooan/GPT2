@@ -1,0 +1,30 @@
+﻿@page "/users"
+@inject ParkingWasm.Services.Store Store
+
+<h3>사용자 관리</h3>
+
+<div class="mb-3">
+    <button class="btn btn-success" @onclick="AddDemo">샘플 추가</button>
+</div>
+
+<table class="table">
+    <thead><tr><th>이름</th><th>소속</th><th>주차권</th></tr></thead>
+    <tbody>
+        @foreach (var u in Store.Users)
+        {
+            <tr>
+                <td>@u.Name</td>
+                <td>@u.Dept</td>
+                <td>@(u.HasPass ? "보유" : "없음")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private async Task AddDemo()
+    {
+        await Store.AddUser("김철수", "개발팀", true);
+        StateHasChanged();
+    }
+}

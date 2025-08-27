@@ -1,0 +1,20 @@
+﻿@page "/settings"
+@inject ParkingWasm.Services.Store Store
+
+<h3>설정</h3>
+
+<div class="mb-3">
+    <label class="form-label">월별 외부 주차 비용 한도(원)</label>
+    <input class="form-control" type="number" @bind="limit" />
+</div>
+<button class="btn btn-primary" @onclick="Save">저장</button>
+
+@code {
+    private decimal limit;
+    protected override void OnInitialized() => limit = Store.Settings.MonthlyCostLimit;
+    private async Task Save()
+    {
+        Store.Settings.MonthlyCostLimit = limit;
+        await Task.CompletedTask;
+    }
+}

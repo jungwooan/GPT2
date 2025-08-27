@@ -1,0 +1,17 @@
+﻿@inherits LayoutComponentBase
+
+<div class="container-fluid">
+    <div class="row flex-nowrap">
+        <aside class="col-12 col-lg-2 border-end p-0">
+            <nav class="list-group list-group-flush sticky-lg-top top-0">
+                <NavLink href="/calendar" class="list-group-item list-group-item-action"><i class="bi bi-calendar3"></i> 캘린더</NavLink>
+                <NavLink href="/users" class="list-group-item list-group-item-action"><i class="bi bi-people"></i> 사용자 관리</NavLink>
+                <NavLink href="/statistics" class="list-group-item list-group-item-action"><i class="bi bi-graph-up"></i> 통계</NavLink>
+                <NavLink href="/settings" class="list-group-item list-group-item-action"><i class="bi bi-gear"></i> 설정</NavLink>
+            </nav>
+        </aside>
+        <main class="col p-3">
+            @Body
+        </main>
+    </div>
+</div>
